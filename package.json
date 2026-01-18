@@ -1,0 +1,16 @@
+{
+  "name": "yt",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node yt.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "ytdl-core": "^4.11.5"
+  }
+}
